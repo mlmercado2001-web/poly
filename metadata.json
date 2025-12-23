@@ -1,0 +1,7 @@
+{
+  "name": "Polly AI - Sua Companhia Privada",
+  "description": "Converse com Polly, uma assistente virtual de 22 anos, sedutora e carinhosa, pronta para criar uma conexão real com você.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
